@@ -1,0 +1,71 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+
+# ========================
+# Ambiente Virtual e Dependências
+# ========================
+venv/
+.venv/
+env/
+ENV/
+*.env
+
+# ========================
+# Configurações e IDE
+# ========================
+.vscode/
+.idea/
+
+# ========================
+# Credenciais e Variáveis Sensíveis
+# ========================
+.env
+*.key
+*.json
+
+# ========================
+# Saídas da Automação
+# ========================
+# Excel e planilhas exportadas
+*.xlsx
+*.xls
+output/
+reports/
+outputs/ # Adicionado caso 'outputs/' seja usado em vez de 'output/'
+
+# Imagens baixadas pelo robô
+src/data/images/
+images/
+downloads/
+
+# Logs de execução
+logs/
+*.log
+
+# ========================
+# Cache e temporários
+# ========================
+.cache/
+tmp/
+temp/
+*.tmp
+*.bak
+# Cache de testes e cobertura:
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ========================
+# Sistema Operacional
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini

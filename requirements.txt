@@ -1,0 +1,9 @@
+requests
+python-dotenv
+pandas
+xlsxwriter
+pydantic
+pytest
+requests-mock
+python-slugify
+openpyxl
