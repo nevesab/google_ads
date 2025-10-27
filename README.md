@@ -6,7 +6,7 @@
 
 ## Visão Geral
 
-**google_ads** é uma automação em Python projetada para realizar pesquisas no Google Shopping (via SerpApi), extrair os anúncios retornados e produzir uma análise estruturada dos 20 primeiros resultados. O objetivo do projeto é demonstrar competência prática em RPA — arquitetura modular, tratamento de exceções, engenharia de dados leve e entrega de artefatos reutilizáveis (planilha + imagens baixadas localmente).
+**google_ads** é uma automação em Python projetada para realizar pesquisas no Google Shopping (via SerpApi), extrair os anúncios retornados e produzir uma análise estruturada dos 20 primeiros resultados.
 
 O projeto foi construído priorizando: **resiliência**, **manutenibilidade**, **observabilidade** e **portabilidade**.
 
@@ -54,7 +54,7 @@ Ao executar a automação, o usuário terá:
 
 ## Dependências e raciocínio de escolha técnica
 
-> Abaixo está a lista de bibliotecas usadas com a justificativa técnica (por que eu, como RPA Sênior, escolhi cada uma).
+> Abaixo está a lista de bibliotecas usadas com a justificativa.
 
 * **requests**
 
